@@ -1,0 +1,20 @@
+{
+  "name": "neon-badminton-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.4.0",
+    "react-big-calendar": "^1.8.4",
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
